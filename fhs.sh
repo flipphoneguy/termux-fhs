@@ -5,7 +5,6 @@ set -euo pipefail
 
 P=/data/data/com.termux/files/usr
 
-# Every change this repo makes to / or /system lives here, nowhere else.
 # Format: type path target label-from
 #   link: symlink path -> target
 #   dir:  plain directory (target is -), only removed by undo if empty
